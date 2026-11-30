@@ -1,6 +1,12 @@
 # Wincash 3033
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
 
+### 3033.6 (29/11/2026)
+* ``PR 2239``: Na carga da balança, identifica produtos e dados inválidos antes de gerar os arquivos e informa como corrigir cada item.
+* ``PR 2294``: Nova conciliação manual do histórico de estoque, com prévia, escolha da data de corte e retomada após interrupção.
+
+### 3033.5 (29/11/2026)
+* ``PR 2286``: O cancelamento de venda conclui o estorno mesmo quando o estoque permanece negativo; saídas que deixariam o saldo negativo continuam bloqueadas.
 ### 3033.4 (25/11/2026)
 * ``PR 2267``: A autorização do supervisor para estoque negativo vale só para a venda atual; se a baixa falhar, o sistema interrompe o fluxo e alerta o usuário.
 

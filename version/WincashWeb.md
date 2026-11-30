@@ -3,6 +3,20 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.108 / 108.10 (29/11/2026)
+**Wincash Web**
+* ``PR 2269``: Novo relatório de **Produtos em Promoção**, com exportação e impressão.
+* ``PR 2271``: Novo relatório de **Análise de Rentabilidade**, com filtros por classificação do produto, markup e margem, além de exportação e impressão.
+* ``PR 2272``: Novo relatório de **Cashback**, com consulta, exportação e impressão.
+* ``PR 2274``: Novo relatório de **Compras por Fornecedor**, com consulta e impressão.
+* ``PR 2275``: Cadastro e consulta de **Locações**, com opção de gerar venda pelo fechamento normal do Balcão.
+* ``PR 2283``: No **Balcão**, permite prosseguir com item sem estoque mediante autorização de supervisor ou gerente, com nova validação no fechamento.
+* ``PR 2284``: Cadastro de **Transportadoras** e de configurações fiscais de **Impostos**, como ICMS, CFOP, CST, convênios e NCMs.
+* ``PR 2288``: No **Balcão**, permite marcar orçamento aberto como perdido e informar o motivo.
+* ``PR 2204``: A página inicial informa quando o servidor está indisponível e oferece nova tentativa de conexão.
+
+**Gsoft API**
+* ``PR 2292``: A baixa de contas a pagar deixa de depender da fila de aprovação, sem remover os privilégios de aprovação do cadastro.
 ### 1.0.107 / 108.8 (25/11/2026)
 **Wincash Web**
 * ``PR 2273``: A geração em lote de NF-e de devolução continua com os cupons válidos; cupons sem XML ou inelegíveis são informados, e os que não cabem na nota atual podem seguir para a próxima.
