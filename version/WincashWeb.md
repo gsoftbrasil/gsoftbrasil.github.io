@@ -3,6 +3,15 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.109 / 109.2 (02/12/2026)
+**Wincash Web**
+* `PR 2303`: No login, exibe mensagens claras para falhas de conexão com a empresa ou a API local.
+* `PR 2305`: A exportação de **Contas a Receber Completo** inclui todos os registros filtrados, mesmo além das páginas exibidas na tela.
+* `PR 2312`: Na nota de entrada, permite ajustar vencimentos e parcelar contas a pagar, com validações e confirmação integrada.
+
+**Gsoft API**
+* `PR 2309`: As comandas do iFood passam a mostrar a quantidade de cada complemento, inclusive tamanho e sabor de pizza.
+
 ### 1.0.108 / 108.10 (29/11/2026)
 **Wincash Web**
 * ``PR 2269``: Novo relatório de **Produtos em Promoção**, com exportação e impressão.

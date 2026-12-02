@@ -1,6 +1,10 @@
 # Wincash 3033
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
 
+### 3033.7 (02/12/2026)
+* `PR 2307`: No **Ajuste de Preços**, corrige os reajustes em massa após filtros por setor, grupo ou fornecedor e alinha a atualização das tabelas de preço.
+* `PR 2304`: Na importação de uma requisição aberta, mantém os produtos já incluídos mesmo se forem inativados depois; novos produtos continuam sujeitos à validação de atividade.
+
 ### 3033.6 (29/11/2026)
 * ``PR 2239``: Na carga da balança, identifica produtos e dados inválidos antes de gerar os arquivos e informa como corrigir cada item.
 * ``PR 2294``: Nova conciliação manual do histórico de estoque, com prévia, escolha da data de corte e retomada após interrupção.
