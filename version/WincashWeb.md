@@ -9,6 +9,7 @@ A atualização é automática — não há download manual.
 * `PR 2305`: A exportação de **Contas a Receber Completo** inclui todos os registros filtrados, mesmo além das páginas exibidas na tela.
 * `PR 2312`: Na nota de entrada, permite ajustar vencimentos e parcelar contas a pagar, com validações e confirmação integrada.
 
+### Gsoft API 109.1 (02/12/2026)
 **Gsoft API**
 * `PR 2309`: As comandas do iFood passam a mostrar a quantidade de cada complemento, inclusive tamanho e sabor de pizza.
 
