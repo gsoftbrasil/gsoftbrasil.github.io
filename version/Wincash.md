@@ -1,6 +1,15 @@
 # Wincash 3033
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
 
+### 3033.9 (04/12/2026)
+* ``PR 2329``: Na emissão de NFC-e pelo Wincash, prepara os títulos fiscais antes de gerar os dados de pagamento.
+* ``PR 2330``: Registra a versão do executável no histórico e na auditoria de estoque.
+* ``PR 2333``: Registra cada movimentação de estoque junto com a atualização do saldo, em uma única operação.
+
+### 3033.8 (04/12/2026)
+* ``PR 2053``: Corrige a atualização dos produtos durante a importação da NF de entrada e mantém o registro de falhas do processo.
+* ``PR 2317``: Na recorrência diária de contas a pagar, evita títulos duplicados e repõe os vencimentos após as baixas.
+
 ### 3033.7 (02/12/2026)
 * `PR 2307`: No **Ajuste de Preços**, corrige os reajustes em massa após filtros por setor, grupo ou fornecedor e alinha a atualização das tabelas de preço.
 * `PR 2304`: Na importação de uma requisição aberta, mantém os produtos já incluídos mesmo se forem inativados depois; novos produtos continuam sujeitos à validação de atividade.

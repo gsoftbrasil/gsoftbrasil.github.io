@@ -1,3 +1,12 @@
+# NFCeTop 335 / NFCeMonitor
+[Download NFCeTop](https://servidor.gsoft.com.br/NFCeTop/335/NFCeTop.exe) · NFCeTop e NFCeMonitor são documentados juntos nesta linha de versão.
+
+### 335.2 (04/12/2026)
+**NFCeTop**
+* ``PR 2320``: Reconhece o regime contábil do **MEI** no cadastro do emitente e na emissão da NFC-e.
+
+___
+
 # NFCeTop 330 / NFCeMonitor
 [Download NFCeTop](https://servidor.gsoft.com.br/NFCeTop/330/NFCeTop.exe) · NFCeTop e NFCeMonitor são documentados juntos nesta linha de versão.
 
