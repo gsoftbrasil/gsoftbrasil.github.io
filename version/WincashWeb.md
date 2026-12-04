@@ -3,6 +3,17 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.110 / 109.3 (04/12/2026)
+**Wincash Web**
+* ``PR 1697``: Cadastro e configuração de **formas de pagamento**, condições, taxas de cartão e registro no caixa.
+* ``PR 2324``: No **Demonstrativo de Vendas**, mostra o crédito usado na baixa de títulos quando houver valor.
+* ``PR 2326``: Exibe a **chave de acesso** no grid de manifestos pendentes, com consulta da chave completa.
+* ``PR 2331``: Na reimpressão A4 do **Balcão**, tenta carregar fotos localmente e usa a consulta externa como alternativa; falhas ou demora não impedem a impressão.
+
+**Gsoft API**
+* ``PR 2318``: No **Demonstrativo de Vendas**, calcula o crédito gerado por devoluções considerando a operação, a venda e o filtro de loja.
+* ``PR 2336``: Registra na auditoria as movimentações de estoque feitas pela Gsoft API.
+
 ### 1.0.109 / 109.2 (02/12/2026)
 **Wincash Web**
 * `PR 2303`: No login, exibe mensagens claras para falhas de conexão com a empresa ou a API local.
