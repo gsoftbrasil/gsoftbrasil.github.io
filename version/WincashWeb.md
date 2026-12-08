@@ -3,6 +3,24 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.112 / 109.5 (08/12/2026)
+**Wincash Web**
+* ``PR 2342``: Em **Contas a Receber**, padroniza os rótulos para **Receber** e **Vencimento**.
+* ``PR 2358``: Permite exportar em JSON os detalhes de pedidos e orçamentos pelo **Balcão**.
+* ``PR 2365``: Na reimpressão de pedidos e orçamentos, permite incluir as médias de markup e margem; ajusta também o painel de itens e as opções de exportação.
+
+**Gsoft API**
+* ``PR 2345``: Corrige a ordenação das tabelas de preço no cadastro de produtos.
+* ``PR 2352``: Corrige o reajuste de mensalidades para atualizar os valores dos contratos e de seus itens.
+* ``PR 2359``: Na integração com iFood, eventos antigos sem comprovação passam por revisão automática; a espera fica limitada aos pedidos afetados.
+
+### 1.0.111 (08/12/2026)
+**Wincash Web**
+* ``PR 2244``: Recupera as telas de **Pedidos de Venda** e **Orçamentos**, com filtros, painel de operação e consulta/criação dos documentos.
+* ``PR 2347``: Exibe o símbolo de percentual nos campos de **Markup** e **Margem de Lucro**.
+* ``PR 2348``: Permite informar desconto percentual ou em reais por item nos contratos de assinatura e exibe o regime tributário do cliente.
+* ``PR 2349``: Acrescenta às opções de impressão A4 da venda a inclusão das médias de lucro e markup.
+
 ### 1.0.110 / 109.3 (04/12/2026)
 **Wincash Web**
 * ``PR 1697``: Cadastro e configuração de **formas de pagamento**, condições, taxas de cartão e registro no caixa.
