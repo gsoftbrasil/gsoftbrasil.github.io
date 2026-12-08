@@ -12,7 +12,6 @@ A atualização é automática — não há download manual.
 **Gsoft API**
 * ``PR 2345``: Corrige a ordenação das tabelas de preço no cadastro de produtos.
 * ``PR 2352``: Corrige o reajuste de mensalidades para atualizar os valores dos contratos e de seus itens.
-* ``PR 2353``: Atualiza a emissão de NFS-e para atender prestadores do regime normal.
 * ``PR 2359``: Na integração com iFood, eventos antigos sem comprovação passam por revisão automática; a espera fica limitada aos pedidos afetados.
 
 ### 1.0.111 (08/12/2026)
