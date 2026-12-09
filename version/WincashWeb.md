@@ -3,6 +3,16 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.113 / 109.6 (08/12/2026)
+**Wincash Web**
+* ``PR 2368``: Inclui os percentuais de **Markup** e **Lucro** na impressão do Demonstrativo de Vendas.
+* ``PR 2373``: Melhora a impressão pelo **Balcão** e a exportação de pedidos e orçamentos, com a prévia preparada antes da ação.
+
+**Gsoft API**
+* ``PR 2354``: Permite ativar a transmissão automática de devoluções de CF-e por configuração e evita consultas repetidas à fila quando o recurso está desligado.
+* ``PR 2369``: Ordena as tabelas de preço exibidas na formação da nota fiscal de entrada.
+* ``PR 2372``: Aceita vencimentos no formato ISO na geração de contas a pagar e informa qual dado da parcela precisa de correção.
+
 ### 1.0.112 / 109.5 (08/12/2026)
 **Wincash Web**
 * ``PR 2342``: Em **Contas a Receber**, padroniza os rótulos para **Receber** e **Vencimento**.
