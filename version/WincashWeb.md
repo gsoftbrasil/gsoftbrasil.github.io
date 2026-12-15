@@ -18,6 +18,7 @@ A atualização é automática — não há download manual.
 **Wincash Web**
 * ``PR 2376``: No arquivo JSON exportado pelo Balcão, inclui os percentuais médios de markup e margem de lucro calculados com os itens e a configuração atuais.
 * ``PR 2381``: No Cardápio Digital, disponibiliza relatório com os QR codes das mesas e exportação da relação em PDF.
+
 ### 1.0.113 / 109.6 (08/12/2026)
 **Wincash Web**
 * ``PR 2368``: Inclui os percentuais de **Markup** e **Lucro** na impressão do Demonstrativo de Vendas.
