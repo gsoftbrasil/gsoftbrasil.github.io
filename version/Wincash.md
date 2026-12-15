@@ -1,6 +1,17 @@
 # Wincash 3033
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
 
+### 3033.14 (15/12/2026)
+* ``PR 2391``: Ao abrir o menu, usa o título em cache ou um padrão enquanto consulta o título online; atualiza quando recebe a resposta.
+* ``PR 2390``: Atualiza o cálculo do custo no Balcão e na entrada de notas para considerar o desconto e a quantidade por caixa, evitando o uso de custo unitário desatualizado.
+
+### 3033.12 (15/12/2026)
+* ``PR 2388``: Corrige erros ao excluir ou alterar requisições e ao faturá-las, mantendo os itens acessíveis durante a baixa e o estorno.
+* ``PR 2383``: Na entrada de notas, calcula o custo por caixa e por unidade com base nas quantidades informadas; ao transferir itens com desconto para uma requisição, preserva os valores bruto e líquido da linha selecionada.
+
+### 3033.10 (15/12/2026)
+* ``PR 2385``: Na baixa de estoque de requisições e na atualização de produtos da nota de entrada, evita erros ao processar os itens.
+
 ### 3033.9 (04/12/2026)
 * ``PR 2329``: Na emissão de NFC-e pelo Wincash, prepara os títulos fiscais antes de gerar os dados de pagamento.
 * ``PR 2330``: Registra a versão do executável no histórico e na auditoria de estoque.
