@@ -11,6 +11,7 @@
 
 ### 3033.10 (15/12/2026)
 * ``PR 2385``: Na baixa de estoque de requisições e na atualização de produtos da nota de entrada, evita erros ao processar os itens.
+
 ### 3033.9 (04/12/2026)
 * ``PR 2329``: Na emissão de NFC-e pelo Wincash, prepara os títulos fiscais antes de gerar os dados de pagamento.
 * ``PR 2330``: Registra a versão do executável no histórico e na auditoria de estoque.
