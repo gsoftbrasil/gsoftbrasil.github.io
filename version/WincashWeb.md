@@ -3,6 +3,21 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### Gsoft API 110.2 (15/12/2026)
+**Gsoft API**
+* ``PR 2276``: Na API, passa a considerar o DIFAL do Simples Nacional na formação de preços e na entrada de notas fiscais.
+* ``PR 2392``: Ao limpar uma reserva de emissão de NF-e, remove também os registros associados, evitando que itens antigos sejam reutilizados em outra emissão.
+* ``PR 2406``: Na emissão de NF-e, gera sempre os campos da Reforma Tributária, sem depender de uma opção do emitente.
+* ``PR 2420``: A API passa a dar suporte ao modo garçom do Cardápio Digital, incluindo mesas, comandas e lançamento de pedidos.
+
+### 1.0.115 / 109.8 (15/12/2026)
+**Gsoft API**
+* ``PR 2377``: Corrige o salvamento dos horários de disponibilidade de produtos do cardápio e a inclusão de complementos por grupos.
+
+### 1.0.114 (15/12/2026)
+**Wincash Web**
+* ``PR 2376``: No arquivo JSON exportado pelo Balcão, inclui os percentuais médios de markup e margem de lucro calculados com os itens e a configuração atuais.
+* ``PR 2381``: No Cardápio Digital, disponibiliza relatório com os QR codes das mesas e exportação da relação em PDF.
 ### 1.0.113 / 109.6 (08/12/2026)
 **Wincash Web**
 * ``PR 2368``: Inclui os percentuais de **Markup** e **Lucro** na impressão do Demonstrativo de Vendas.
