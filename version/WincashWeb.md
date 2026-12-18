@@ -91,6 +91,10 @@ A atualização é automática — não há download manual.
 **Wincash Web**
 * ``PR 2265``: Na operação de devolução de CF-e, a tela informa os limites da nota e permite excluir notas geradas que ainda não estão autorizadas nem em processamento.
 
+### Gsoft API 110.5 (15/12/2026)
+**Gsoft API**
+* ``PR 2423``: Permite enviar pedidos do Cardápio Digital com opções de complemento incluídas, mesmo sem grupo de complementos vinculado.
+
 ### 1.0.105 / 108.6 (24/11/2026)
 **Wincash Web**
 * ``PR 2217``: Central iFood reorganizada para acompanhar pedidos, expedição e taxas; inclui resumo financeiro, edição de horários e acesso ao chat por widget.
