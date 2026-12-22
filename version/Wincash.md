@@ -11,7 +11,10 @@
 * ``PR 2470``: Preserva a origem e os valores da formação de preço antiga ao reabrir o cadastro, evitando que a configuração fique inválida.
 
 ### 3050.1 (21/12/2026)
+* ``PR 2412``: Atualiza para FortesReport a impressão do DANFE usado na NF-e Net, Nova Fatura e Formação de Preço — Lucro Real; a regressão de alguns fluxos de impressão ainda aguarda homologação.
+* ``PR 2414``: Remove a importação local de XML da tela Nota Fiscal de Serviços; a consulta e as ações sobre notas já cadastradas continuam disponíveis.
 * ``PR 2413``: Nova formação de preço no cadastro de produtos e na entrada de notas, habilitada por empresa; o fluxo anterior continua disponível.
+* ``PR 2434``: Conciliação manual do estoque em lote, com escolha de data de corte e retomada após interrupção.
 
 ___
 
@@ -19,7 +22,7 @@ ___
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
 
 ### 3034.1 (21/12/2026)
-* ``PR 2434``: Conciliação manual do estoque em lote, com escolha de data de corte e retomada após interrupção.
+* Publicação da versão **3034.1** do Wincash.
 
 ### 3033.15 (21/12/2026)
 * ``PR 2447``: Na formação de preço, consolida o custo por caixa e unidade e evita aplicar o mesmo desconto duas vezes.
