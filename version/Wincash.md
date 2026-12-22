@@ -1,5 +1,29 @@
+# Wincash 3050
+[Download](https://servidor.gsoft.com.br/wincash/3050/Wincash.exe)
+
+### 3050.4 (21/12/2026)
+* ``PR 2480``: Na atualização tributária em lote, processa os produtos em blocos e permite retomar a partir do bloco com falha; apresenta a relação de produtos ignorados.
+
+### 3050.3 (21/12/2026)
+* ``PR 2475``: Corrige o recálculo do custo de venda na aba de precificação externa.
+
+### 3050.2 (21/12/2026)
+* ``PR 2470``: Preserva a origem e os valores da formação de preço antiga ao reabrir o cadastro, evitando que a configuração fique inválida.
+
+### 3050.1 (21/12/2026)
+* ``PR 2413``: Nova formação de preço no cadastro de produtos e na entrada de notas, habilitada por empresa; o fluxo anterior continua disponível.
+
+___
+
 # Wincash 3033
 [Download](https://servidor.gsoft.com.br/wincash/3033/Wincash.exe)
+
+### 3034.1 (21/12/2026)
+* ``PR 2434``: Conciliação manual do estoque em lote, com escolha de data de corte e retomada após interrupção.
+
+### 3033.15 (21/12/2026)
+* ``PR 2447``: Na formação de preço, consolida o custo por caixa e unidade e evita aplicar o mesmo desconto duas vezes.
+* ``PR 2450``: Na baixa de requisições e reservas, corrige a conciliação de estoque e permite escolher uma data de corte até o último checkpoint.
 
 ### 3033.14 (15/12/2026)
 * ``PR 2391``: Ao abrir o menu, usa o título em cache ou um padrão enquanto consulta o título online; atualiza quando recebe a resposta.

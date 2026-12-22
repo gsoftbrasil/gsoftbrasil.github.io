@@ -1,3 +1,21 @@
+# NFeTop 350
+[Download](https://servidor.gsoft.com.br/NFeTop/350/NFeTop.exe)
+
+### 350.3 (21/12/2026)
+* Publicação da versão **350.3** do NFeTop.
+
+### 350.1 (21/12/2026)
+* ``PR 2200``: No relatório de NF-e, inclui uma aba de frete com filtros e totais.
+* ``PR 2278``: Na inutilização de numeração, impede informar um intervalo acima do último número emitido e evita confirmações repetidas.
+* ``PR 2370``: Inclui o Simulador RTC para consultar as alíquotas municipais do ano corrente.
+* ``PR 2392``: Ao gerar NF-e a partir de uma venda, evita misturar itens de outra venda e descarta registros incompletos.
+* ``PR 2402``: Atualiza as finalidades de NF-e e converte tipos operacionais antigos ao gerar o XML.
+* ``PR 2404``: Gera os campos da Reforma Tributária sem depender de uma opção do emitente.
+* ``PR 2407``: Inclui campos de NCM, NBS e classificação tributária nos cadastros da Reforma Tributária.
+* ``PR 2408`` / ``PR 2410``: Atualiza a tela de emissão e a busca F3 com o novo padrão visual.
+
+___
+
 # NFeTop 332
 [Download](https://servidor.gsoft.com.br/NFeTop/332/NFeTop.exe)
 
