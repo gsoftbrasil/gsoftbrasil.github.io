@@ -3,10 +3,26 @@
 Esta página reúne as alterações do **Wincash Web** e da **Gsoft API** (serviço local de integração).
 A atualização é automática — não há download manual.
 
+### 1.0.118 (21/12/2026)
+**Wincash Web**
+* ``PR 2459``: No relatório **Vendas de Produtos por Horário**, virtualiza a matriz para exibir as linhas visíveis e mantém a consulta aberta até a grade aparecer em telas menores.
+
+### 1.0.116 / 110.6 (21/12/2026)
+**Wincash Web**
+* ``PR 2438``: Atualiza a interface para o design system Gsoft, com quatro temas Gsoft e migração das preferências antigas.
+* ``PR 2439``: Na Central iFood, melhora a recuperação de eventos e notificações; pedidos aceitos podem gerar a venda automaticamente, sem duplicá-la, com integração à Gsoft API.
+* ``PR 2452``: Novo relatório **Vendas de Produtos por Horário**, com filtros, curva por produto e exportação.
+* ``PR 2455``: Exibe o andamento durante consultas de relatórios.
+* ``PR 2456``: Corrige a abertura dos filtros em telas menores.
+
+### Gsoft API 110.5 (15/12/2026)
+**Gsoft API**
+* ``PR 2423``: Permite enviar pedidos do Cardápio Digital com opções de complemento incluídas, mesmo sem grupo de complementos vinculado.
+* ``PR 2428``: Corrige o cálculo de complementos com preço zero no Cardápio Digital.
+
 ### Gsoft API 110.2 (15/12/2026)
 **Gsoft API**
 * ``PR 2276``: Na API, passa a considerar o DIFAL do Simples Nacional na formação de preços e na entrada de notas fiscais.
-* ``PR 2392``: Ao limpar uma reserva de emissão de NF-e, remove também os registros associados, evitando que itens antigos sejam reutilizados em outra emissão.
 * ``PR 2406``: Na emissão de NF-e, gera sempre os campos da Reforma Tributária, sem depender de uma opção do emitente.
 * ``PR 2420``: A API passa a dar suporte ao modo garçom do Cardápio Digital, incluindo mesas, comandas e lançamento de pedidos.
 
@@ -90,10 +106,6 @@ A atualização é automática — não há download manual.
 ### 1.0.106 / 108.7 (25/11/2026)
 **Wincash Web**
 * ``PR 2265``: Na operação de devolução de CF-e, a tela informa os limites da nota e permite excluir notas geradas que ainda não estão autorizadas nem em processamento.
-
-### Gsoft API 110.5 (15/12/2026)
-**Gsoft API**
-* ``PR 2423``: Permite enviar pedidos do Cardápio Digital com opções de complemento incluídas, mesmo sem grupo de complementos vinculado.
 
 ### 1.0.105 / 108.6 (24/11/2026)
 **Wincash Web**
