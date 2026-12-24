@@ -1,6 +1,9 @@
 # NFeTop 350
 [Download](https://servidor.gsoft.com.br/NFeTop/350/NFeTop.exe)
 
+### 350.7 (23/12/2026)
+* ``PR 2471``: Corrige a faixa **FATURA/DUPLICATAS** e o código de pagamento por prazo na NF-e; se o logotipo estiver inválido, a impressão continua sem ele.
+
 ### 350.3 (21/12/2026)
 * Publicação da versão **350.3** do NFeTop.
 
