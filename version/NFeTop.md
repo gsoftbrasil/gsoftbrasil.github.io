@@ -8,6 +8,7 @@
 * Publicação da versão **350.3** do NFeTop.
 
 ### 350.1 (21/12/2026)
+* ``PR 2207``: Atualiza a impressão do DANFE para o FortesReport, com opções de leiaute compatíveis com a Reforma Tributária.
 * ``PR 2200``: No relatório de NF-e, inclui uma aba de frete com filtros e totais.
 * ``PR 2278``: Na inutilização de numeração, impede informar um intervalo acima do último número emitido e evita confirmações repetidas.
 * ``PR 2370``: Inclui o Simulador RTC para consultar as alíquotas municipais do ano corrente.
@@ -16,6 +17,7 @@
 * ``PR 2404``: Gera os campos da Reforma Tributária sem depender de uma opção do emitente.
 * ``PR 2407``: Inclui campos de NCM, NBS e classificação tributária nos cadastros da Reforma Tributária.
 * ``PR 2408`` / ``PR 2410``: Atualiza a tela de emissão e a busca F3 com o novo padrão visual.
+* ``PR 2436``: Sincroniza o Catálogo Fiscal da Reforma Tributária e permite revisar manualmente os registros e suas divergências.
 
 ___
 
