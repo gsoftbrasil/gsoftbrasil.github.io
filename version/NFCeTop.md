@@ -1,5 +1,19 @@
-# NFCeTop 335 / NFCeMonitor
-[Download NFCeTop](https://servidor.gsoft.com.br/NFCeTop/335/NFCeTop.exe) · NFCeTop e NFCeMonitor são documentados juntos nesta linha de versão.
+# NFCeTop 350 / NFCeMonitor
+[Download NFCeTop](https://servidor.gsoft.com.br/NFCeTop/350/NFCeTop.exe) · NFCeTop e NFCeMonitor são documentados juntos nesta linha de versão.
+
+### 350.1 (21/12/2026)
+**NFCeTop**
+* ``PR 1801``: Protege a numeração da NFC-e contra saltos inesperados e evita que números isolados avancem a sequência.
+* ``PR 1830``: Avisa sobre emitentes com CNPJ ou inscrição estadual duplicados e impede salvar o cadastro duplicado.
+
+### 336.2 (15/12/2026)
+**NFCeTop**
+* ``PR 2417``: Completa o endereço do destinatário a partir de consulta à ReceitaWS quando os dados cadastrados não estão disponíveis.
+
+### 336.1 (15/12/2026)
+**NFCeTop**
+* ``PR 2405``: Gera os campos da Reforma Tributária na NFC-e sem depender da opção específica do emitente.
+* ``PR 2415``: Usa o endereço cadastrado do destinatário identificado pelo CNPJ ao preencher os dados da NFC-e.
 
 ### 335.2 (04/12/2026)
 **NFCeTop**
